@@ -2,7 +2,7 @@
 
 公开入口 [共享修理日](https://yangsongbaofu-dot.github.io/lijing-ai-classroom-v4/)。
 
-45 分钟，10 页。通过同一社区公益活动练习选择工具、写清提示词、复用做法和检查协作产出。逐页讲稿见 [presenter-guide.md](presenter-guide.md)。
+45 分钟，10 页。通过同一社区公益活动练习选择工具、写清提示词、复用做法和检查协作产出。逐页讲稿见 [presenter-guide.md](presenter-guide.md)。课程提供可复用的 [招募稿核查 Skill](skill-template.md)。
 
 ## 使用
 
@@ -16,7 +16,7 @@
 
 需要 Node.js 22 或更新版本。运行 npm ci 和 npm run build，得到 dist/index.html。原型用 npm run build:prototype 生成 dist/prototypes.html。两者均内联脚本与样式，课堂无需联网或安装依赖。Three.js 依赖通过 package-lock.json 固定，许可证同时嵌入 HTML。
 
-安装 Chromium 测试浏览器后，运行 npm run verify 和 node scripts/verify-prototypes.mjs。录屏使用 node scripts/record.mjs，另需系统 PATH 中有 FFmpeg。
+安装 Chromium 测试浏览器后，运行 npm run verify 和 node scripts/verify-prototypes.mjs。录屏使用 node scripts/capture-silent-scenarios.mjs，另需系统 PATH 中有 FFmpeg。
 
 src/course.js 和 src/course.css 负责课程内容与版式，src/shell.js 负责导航，src/scenes 存放三座实验台的实现。发布入口从 dist/index.html 构建取得。
 
