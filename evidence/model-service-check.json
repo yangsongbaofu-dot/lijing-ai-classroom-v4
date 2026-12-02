@@ -1,0 +1,24 @@
+{
+  "last_recorded_errors": [
+    {
+      "timestamp": "2026-12-02T07:30:28.902Z",
+      "turn_id": "01a23589-a967-7290-8c9c-56f3310347d8",
+      "error": {
+        "message": "{\"error\":{\"code\":\"get_channel_failed\",\"message\":\"当前服务暂不支持该模型，请选择其他模型 (request id: 202612020729093213336788268d9d6ymRvKT0Z)\",\"type\":\"new_api_error\"}}",
+        "codex_error_info": "other"
+      }
+    },
+    {
+      "timestamp": "2026-12-02T07:33:36.590Z",
+      "turn_id": "01a235ac-4594-7a62-b54e-fd42e020aaa4",
+      "error": {
+        "message": "{\"error\":{\"code\":\"get_channel_failed\",\"message\":\"当前服务暂不支持该模型，请选择其他模型 (request id: 202612020732167258531048268d9d6Q7xg96ZL)\",\"type\":\"new_api_error\"}}",
+        "codex_error_info": "other"
+      }
+    }
+  ],
+  "current_session": "Active tools and browser checks succeeded after the error. No restart or reinstall performed.",
+  "runtime_model": "gpt-6.1-sol",
+  "stored_default_model": "gpt-6.2-sol",
+  "native_binary_attachment_upload_tool": false
+}

@@ -1,0 +1,40 @@
+{
+  "anonymousDownloads": 6,
+  "byteIdentical": true,
+  "sourceFiles": 11,
+  "media": [
+    {
+      "path": "D:\\项目演示\\lijing-ai-classroom-v4\\evidence\\recordings\\01-ai-universe.mp4",
+      "codec": "h264",
+      "width": 1440,
+      "height": 900,
+      "audioTracks": 0,
+      "duration": 11.88
+    },
+    {
+      "path": "D:\\项目演示\\lijing-ai-classroom-v4\\evidence\\recordings\\02-prompt-lab.mp4",
+      "codec": "h264",
+      "width": 1440,
+      "height": 900,
+      "audioTracks": 0,
+      "duration": 12.32
+    },
+    {
+      "path": "D:\\项目演示\\lijing-ai-classroom-v4\\evidence\\recordings\\03-multi-agent.mp4",
+      "codec": "h264",
+      "width": 1440,
+      "height": 900,
+      "audioTracks": 0,
+      "duration": 18.32
+    }
+  ],
+  "browser": {
+    "newContext": true,
+    "cookiesBeforeNavigation": 0,
+    "authStateLoaded": false,
+    "status": 200,
+    "title": "丽景社区 · AI 实战公开课 V4.0",
+    "url": "https://yangsongbaofu-dot.github.io/lijing-ai-classroom-v4/",
+    "mediaElements": 0
+  }
+}

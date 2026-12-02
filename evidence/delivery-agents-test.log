@@ -1,0 +1,11 @@
+✔ launches dependent tasks together and requires a separate human decision (0.872ms)
+✔ allows a clean run and routes a returned draft back through review (0.1516ms)
+✔ the audit evaluates the draft even when fault injection is off (0.1239ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 108.3744
