@@ -20,6 +20,7 @@ button { cursor: pointer; }
 button:disabled { cursor: default; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+#slide-title:focus { outline: none; }
 ::selection { background: var(--mint); color: var(--ink); }
 .deck { max-width: 1920px; margin: auto; min-height: 100dvh; display: flex; flex-direction: column; }
 .deck-header {

@@ -97,19 +97,25 @@ function skill(root, entry) {
   const steps = [['输入', '活动资料、目标读者、输出字数'], ['步骤', '抽取事实 → 起草 → 标出未知项'], ['检查', '缺场地时保留「待确认」，核对服务范围与隐私'], ['交付', '标题、招募正文、待确认事项']];
   root.innerHTML = heading('03 / Skill 与 Agent', entry.title, '把固定做法封装成可重复使用的作业说明，这里称作 Skill。每次只换活动资料。') +
     `<div class="skill-layout"><section class="skill-protocol"><h2>招募稿核查 Skill</h2><dl>${steps.map(([label, text]) => `<div><dt>${label}</dt><dd>${text}</dd></div>`).join('')}</dl></section>
-    <section class="skill-run"><h2>本地规则练习</h2><label class="skill-input">待检稿件的场地 <input maxlength="80" value="场地待确认" data-skill-draft></label>
+    <section class="skill-run"><h2>本地规则练习</h2><div class="skill-fields"><label class="skill-input">资料单的场地 <input maxlength="80" value="场地待确认" data-skill-source></label><label class="skill-input">稿件里的场地 <input maxlength="80" value="场地待确认" data-skill-draft></label></div>
     <div class="lesson-actions"><button type="button" class="lesson-button lesson-button--primary" data-skill="sample">代入本次活动</button><button type="button" class="lesson-button" data-skill="reject">跑一次反例</button><button type="button" class="lesson-button" data-skill="check">检查当前输入</button></div>
     <output>资料来源 · 活动资料单。课堂练习只检查场地字段。</output></section></div><p class="lesson-note">验收 · 输入换一场活动，仍能用同一套规则拦住没有依据的地址。</p>`;
   const output = root.querySelector('output');
+  const source = root.querySelector('[data-skill-source]');
   const draft = root.querySelector('[data-skill-draft]');
   root.querySelectorAll('[data-skill]').forEach((button) => button.addEventListener('click', () => {
     const activity = {venue: '场地待确认'};
-    if (button.dataset.skill === 'sample') draft.value = activity.venue;
-    if (button.dataset.skill === 'reject') draft.value = '活动在社区活动室举行';
+    if (button.dataset.skill === 'sample') source.value = draft.value = activity.venue;
+    if (button.dataset.skill === 'reject') {
+      source.value = activity.venue;
+      draft.value = '社区活动室';
+    }
     const candidate = draft.value.trim();
-    const verified = candidate === activity.venue;
+    const expected = source.value.trim();
+    const verified = expected && candidate === expected;
     output.dataset.result = verified ? 'pass' : 'hold';
-    output.textContent = verified ? '通过场地检查 · 「场地待确认」已保留，仍需人工核验整份稿件。' : '拦截不一致 · 待检稿件的场地应该与资料单一致，填写「场地待确认」。';
+    output.textContent = verified ? '通过场地检查 · 「' + candidate + '」与资料单一致，仍需人工核验整份稿件。'
+      : expected ? '拦截不一致 · 请把稿件里的场地改为「' + expected + '」。' : '拦截缺少依据 · 请填写资料单字段。如果尚未确认，写「场地待确认」。';
   }));
 }
 
